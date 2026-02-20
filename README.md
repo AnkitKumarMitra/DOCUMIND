@@ -27,7 +27,7 @@ Filesystem + SQLite Cache
 
 ---
 
-## 🧠 Key Design Decisions
+##  Key Design Decisions
 
 - Text extraction is done once during upload to avoid repeated computation
 - Summarization and Q&A generation are on-demand, not automatic
